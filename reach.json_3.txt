@@ -1,7 +1,6 @@
 {
   "DFIntTaskSchedulerTargetFps": "999999",
   "FFlagTaskSchedulerLimitTargetFpsTo2402": "False",
-
   "DFFlagRakNetStaleSendQueue": "True",
   "DFIntRakNetUseSlidingWindow2_startFactor": "280",
   "DFIntRakNetUseSlidingWindow2_minSpeed": "16384",
@@ -39,7 +38,6 @@
   "DFFlagRakNetDetectRecvThreadOverload": "True",
   "DFFlagRakNetEnablePoll": "True",
   "DFFlagRakNetUseSlidingWindow4": "True",
-
   "DFFlagDebugDisableInterpolation": "True",
   "DFIntS2PhysicsSenderRate": "20",
   "DFIntDataSenderRate": "1200",
@@ -48,12 +46,10 @@
   "DFIntMaxMissedWorldStepsRemembered": "200",
   "DFIntWorldStepMax": "200",
   "DFIntTimestepArbiterThresholdCFLThou": "300",
-
   "DFIntMaxClientSimulationRadius": "10000",
   "DFIntMinClientSimulationRadius": "10000",
   "FFlagDebugUseCustomSimRadius": "True",
   "DFFlagDebugPhysicsSenderDoesNotShrinkSimRadius": "True",
-
   "DFFlagTextureQualityOverrideEnabled": "True",
   "DFIntTextureQualityOverride": "0",
   "DFFlagDisableDPIScale": "True",
@@ -77,13 +73,12 @@
   "FFlagDebugCheckRenderThreading": "True",
   "FFlagDebugRenderingSetDeterministic": "True",
   "FFlagDebugGraphicsPreferD3D11FL10": "True",
-
   "DFIntCheckPVCachedVelThresholdPercent": "0",
   "DFIntCheckPVCachedRotVelThresholdPercent": "0",
   "DFFlagReplicatorCheckReadTableCollisions": "True",
   "DFIntNetworkInDeserializeLimitGameplayMsClient": "1",
   "DFIntNetworkInDeserializeLimitGameplayMsRcc": "1",
   "DFIntInterpolationDtLimitForLod": "1",
-"DFFlagSimAdaptiveExplicitlyMarkInterpolatedAssemblies": "True",
+  "DFFlagSimAdaptiveExplicitlyMarkInterpolatedAssemblies": "True",
   "DFFlagDebugPVLOD0SerializeFullMatrix": "True"
 }
